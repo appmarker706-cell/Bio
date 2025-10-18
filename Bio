@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> (My Introduction) 👋</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        .container {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            max-width: 600px;
+            margin: auto;
+        }
+        h1 {
+            color: #0056b3;
+            border-bottom: 2px solid #0056b3;
+            padding-bottom: 10px;
+        }
+        p {
+            line-height: 1.6;
+        }
+        .highlight {
+            font-weight: bold;
+            color: #d9534f;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1> (My Introduction)</h1>
+        
+        <p>
+            Salam! Mera naam <span class="highlight">[ITX BLANK]</span> hai. 
+        </p>
+        
+        <p>
+            Main <span class="highlight">[i am from Pakistan ]</span> se hoon aur mujhe <span class="highlight">[ma hacking+coding+ programmer hon]</span> pasand hai.
+        </p>
+        
+        <p>
+            Main abhi <span class="highlight">[ma is channal ka owner hon]</span>. 
+            Mera kam hai ki <span class="highlight">[ma ak programmer hon ]</span>.
+        </p>
+        
+        <p>
+            Aap sabse milkar khushi hui! 😊
+        </p>
+    </div>
+
+</body>
+</html>
